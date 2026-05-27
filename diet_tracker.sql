@@ -10,6 +10,7 @@ create table users (
     weight_kg double,  
     goal varchar(20)   
 );
+
 CREATE TABLE meals (
     id int auto_increment primary key,
     name varchar(100) not null,
@@ -47,8 +48,3 @@ insert into meals (name, type, goal, calories, description) VALUES
 ('Rice with Lentils', 'Dinner', 'Maintain Weight', 400, 'Wholesome vegetarian protein meal'),
 ('Grilled Paneer Wrap', 'Lunch', 'Maintain Weight', 370, 'Paneer wrap with salad and whole wheat roti'),
 ('Baked Potato with Salad', 'Dinner', 'Maintain Weight', 380, 'Carb-based meal balanced with fresh salad');
-
-
-
-
-
